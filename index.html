@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🍜 KosFood - Resep Anak Kos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🍜 KosFood</h1>
+      <p class="subtitle">Resep anak kos — murah, cepat, dan gampang!</p>
+    </header>
+
+    <main>
+      <input id="search" type="text" placeholder="Cari resep (misal: telur, mie)..." />
+
+      <div id="resep-list" class="resep-list"></div>
+
+      <!-- Form tambah resep di bawah -->
+      <section id="share-section">
+        <h2>Bagikan Resep Versimu 🍳</h2>
+        <form id="share-form">
+          <input id="nama" type="text" placeholder="Nama resep" required>
+          <input id="bahan" type="text" placeholder="Bahan (pisahkan dengan koma)" required>
+          <input id="waktu" type="text" placeholder="Waktu (contoh: 10 menit)" required>
+          <input id="biaya" type="text" placeholder="Biaya (contoh: Rp5.000)" required>
+          <textarea id="langkah" placeholder="Langkah memasak" required></textarea>
+          <button type="submit">Bagikan Resep</button>
+        </form>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>Made with ❤️ for anak kos. Deploy: GitHub Pages / Docker</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
